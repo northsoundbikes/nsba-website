@@ -169,9 +169,7 @@
     >
         <p class="text-sm leading-5 text-white text-center">
             <a href="#events">
-                <strong class="font-semibold ss-04"
-                    >🔔 May Meeting 5/25 6pm at Zulu's Lynnwood!☔️</strong
-                ><svg
+                <strong class="font-semibold ss-04">🪩 Jan Meeting 1/25 6pm at REI Lynnwood's Community Meeting Room</strong><svg
                     viewBox="0 0 2 2"
                     class="mx-2 inline h-0.5 w-0.5 fill-current"
                     aria-hidden="true"><circle cx="1" cy="1" r="1" /></svg
